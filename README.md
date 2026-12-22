@@ -4,19 +4,8 @@ A **Jekyll** a static site generator for my personal blog.
 
 ## Fresh Install
 
-If you are doing a fresh install you will need to install ruby and ruby-dev.
-
-```bash
-$ sudo apt install ruby ruby-dev
-```
-
-Next install the `gitub-pages` and `bundler`.
-
-```bash
-$ sudo gem install github-pages bundler
-```
-
-Finally install.
+Install the Ruby version in `.ruby-version` (rbenv, chruby and mise pick it up
+automatically), then install the gems.
 
 ```bash
 $ bundle install
@@ -28,11 +17,20 @@ $ bundle install
 $ bundle exec jekyll serve --incremental --drafts --watch --future
 ```
 
+## Deploying
+
+Pushing to `main` runs `.github/workflows/jekyll.yml`, which builds the site with the
+`Gemfile`'s Jekyll and plugins and publishes it to GitHub Pages. Repo **Settings > Pages >
+Source** must be set to "GitHub Actions".
+
 ## Updating Gems and Theme
 
 ```bash
 $ bundle update
 ```
+
+Commit the updated `Gemfile.lock`; the deploy installs exactly those versions. The theme
+version is pinned in `_config.yml` (`remote_theme`).
 
 ## Scrubbing node-red exported flows
 

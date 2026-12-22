@@ -36,6 +36,13 @@ timezone: America/Los_Angeles # https://en.wikipedia.org/wiki/List_of_tz_databas
 include:
   - _pages
 
+# The theme's SCSS uses Sass features that Dart Sass flags as deprecated;
+# silence those warnings since the theme, not this site, has to fix them.
+sass:
+  sourcemap: never
+  quiet_deps: true
+  silence_deprecations: [import, global-builtin, slash-div, color-functions]
+
 # Exclude from processing.
 # The following items will not be processed, by default. Create a custom list
 # to override the default setting.
@@ -50,6 +57,7 @@ include:
 
 # Plugins (previously gems:)
 plugins:
+  - jekyll-remote-theme
   - jekyll-paginate
   - jekyll-sitemap
   - jekyll-gist
