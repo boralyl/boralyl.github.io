@@ -8,7 +8,8 @@ tags:
   - fantasticfest
 classes: wide
 header:
-  image: /assets/images/0022_fantastic_fest_2023_header.jpg
+  overlay_image: /assets/images/0022_fantastic_fest_2023_header.jpg
+  overlay_filter: 0.6
   image_description: "Fantastic Fest 2023 at Alamo Drafthouse Cinema in Austin, TX"
   caption: "Fantastic Fest 2023 at Alamo Drafthouse Cinema in Austin, TX"
 ---

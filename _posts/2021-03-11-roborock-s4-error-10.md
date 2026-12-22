@@ -8,8 +8,9 @@ tags:
   - vacuum
   - roborock
 header:
-  image: /assets/images/0007_header.png
-  image_description: Vacuum Lovelace UI
+  overlay_image: /assets/images/0007_header.png
+  overlay_filter: 0.3
+  image_description: "Roborock S4 robot vacuum on a dark wood floor"
   caption: "Roborock S4 Vacuum (credit: https://en.roborock.com/)"
 ---
 

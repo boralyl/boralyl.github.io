@@ -19,13 +19,14 @@ description: >- # this means to ignore newlines until "baseurl:"
   Software engineer and home automation enthusiast.
 url: "https://aarongodfrey.dev"
 github_username: boralyl
-minimal_mistakes_skin: air
+minimal_mistakes_skin: catppuccin_mocha
 locale: en-US
 search: true
+breadcrumbs: true
 
 # Build settings
 markdown: kramdown
-remote_theme: "mmistakes/minimal-mistakes@4.20.2"
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
 # Outputting
 permalink: /:categories/:title/
 paginate: 5 # amount of posts to show

@@ -1,0 +1,44 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+
+// Overrides must come before the theme import, so theme variables like
+// $system-ui aren't defined yet. Paste the stack from the theme's
+// _sass/minimal-mistakes/_variables.scss ("Modern font stack") instead.
+//$global-font-family: system-ui, sans-serif;
+//$header-font-family: system-ui, sans-serif;
+//$global-font-family: Seravek, 'Gill Sans Nova', Ubuntu, Calibri, 'DejaVu Sans', source-sans-pro, sans-serif;
+
+// Self-hosted web font: Source Sans 3 (humanist sans, SIL OFL, see assets/fonts/OFL.txt).
+// Variable fonts: one file per style covers every weight from 200 to 900.
+// Relative URLs resolve from /assets/css/main.css, so they survive a baseurl change.
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("../fonts/source-sans-3-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("../fonts/source-sans-3-latin-wght-italic.woff2") format("woff2");
+  font-weight: 200 900;
+  font-style: italic;
+  font-display: swap;
+}
+// To go back to system fonts, comment these out and uncomment a line above.
+$global-font-family: "Source Sans 3", system-ui, sans-serif;
+$header-font-family: $global-font-family;   // OK: defined on the line above
+$monospace: ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, Consolas, 'DejaVu Sans Mono', monospace;
+
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+// Catppuccin Mocha skin puts light text ($text-color) on its light pink
+// $primary-color for next/previous buttons (~1.6:1 contrast). Use the dark
+// background color for the text instead (~7:1).
+.pagination--pager,
+.pagination--pager:visited {
+  color: $background-color;
+}
